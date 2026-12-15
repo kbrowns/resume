@@ -1,48 +1,80 @@
-## Kelly Brownsberger
-[linkedin](https://www.linkedin.com/in/kellybrownsberger) | resume@kellybrownsberger.com
+# Kelly Brownsberger
 
-![](mug-embedded.jpg)
+Detroit, MI (remote) · resume@kellybrownsberger.com · linkedin.com/in/kellybrownsberger · github.com/kbrowns · blog.kellybrownsberger.com
 
-### Summary
-Dynamic architect and technologist with extensive experience across the software development lifecycle. Passionate about agile, lean, and DevOps methodologies, I leverage technology to drive business success. Known for building scalable systems that delight users, I combine strategic thinking with practical execution. I thrive on challenges, consistently delivering solutions that exceed expectations and inspire teams to achieve more.
+**Platform engineering leader and hands-on builder · Agentic SDLC at org scale**
 
-References available upon request.
+## Summary
 
-### Experience
+Twenty-plus years in, and I still find myself most at home in a terminal. I've led two enterprise rollouts of agentic development (Cursor at CSG, Claude at ACI Worldwide, ~500 engineers combined), covering budgets, usage reporting, shared skills and plugins, agentic code review, and agentic testing and verification, on top of 25+ years building software, most of it multi-tenant SaaS. I prefer production agentic systems over AI science experiments, validated rebuilds over speculative rewrites, GitOps and self-service over ticket queues, and honest pushback over polite agreement. I keep one foot in the tech and one foot in leadership, and I've never been happy as a hands-off manager.
 
-#### CSG Systems (July 2021 - Present)
-##### Senior Principal Systems Architect
-As one of only seven architects at CSG to hold the prestigious Senior Principal title, I lead the charge in transforming our Ascendon billing system into a cutting-edge, cloud-native, serverless platform. This strategic overhaul not only facilitated CSG's expansion into the APAC and EU markets—previously deemed cost-prohibitive—but also set a new standard for scalability and efficiency. My role extends beyond technical leadership; as a voting member of the Enterprise Architecture Review Board, I am a trusted advisor on DevOps, architecture, security, and operational efficiency. I am currently pioneering the integration of Agentic AI coding assistants, a move that is revolutionizing our development processes. The success of these initiatives has inspired similar transformative projects across our portfolio, underscoring my ability to drive innovation and deliver tangible business results through hands-on leadership and strategic vision.
+## Skills
 
-#### PeopleScout (TrueBlue) (Oct 2019 - July 2021)
-##### Senior Systems Architect
-Chief Architect for PeopleScout, leading the technology roadmap and platform architecture for the Affinix platform. Spearheaded key partner integrations and maintained the continuous integration process. Built frameworks and tools that empowered feature squads, while engaging in strategic planning with stakeholders. My leadership was pivotal in driving technology adoption and operational excellence. Key technologies included Java, NodeJS, Python, and AWS services.
+- **Agentic SDLC & developer AI enablement:** Claude Code, Cursor, shared skills and plugins, rules and context engineering, reusable prompts, agentic code review, agentic testing and verification, agent harnesses for non-code workflows
+- **Agent-ready codebases & docs:** code graphs (codegraph), docs in git as agent-friendly stores, metamaps (navigational maps for agents), markdown as single source for generated PPTX/PDF
+- **AI cost management:** budget planning and management, usage reporting across an org of ~300 engineers
+- **Standards & quality gates:** written standards documents, architecture decision records (ADRs), eval checks in CI
+- **Platform engineering:** AWS multi-account, PCI-DSS, serverless/cloud-native on AWS, Terraform, CI/CD (Azure Pipelines), GitOps, self-service developer platforms
+- **Languages:** C#/.NET, TypeScript/Node.js, Java, Python
 
-#### Autobooks (Sept 2018 - Oct 2019)
-##### Development Team Lead
-Led development for a fintech startup, balancing feature development, production support, and architecture. Drove the transition to a cloud-native platform, enhancing scalability and performance. My leadership fostered a culture of innovation and resilience, ensuring the team consistently met ambitious goals. Utilized .NET Core, SQL Server, and Azure services.
+## Experience
 
-#### CSG International (2006 - 2018)
-###### Principal Systems Architect - Remote Employee
-Contributed to the design and development of CSG's next-gen delivery pipeline and led automation standards for a corporate-wide DevOps transformation. As a key architect, I drove consistency and agility across the organization, mentoring teams and delivering impactful solutions. Technologies included C#, .NET Core, and Jenkins.
+### ACI Worldwide
+**Chief Architect of Applications → Sr. Director, Platform Engineering** · Sep 2025 – Present
 
-###### Systems Architect - Chicago, IL
-Architected and led development for CSG's CSR desktop application and UI framework standardization. Successfully rolled out Silverlight as a UI technology, impacting multiple applications and enhancing user experience. Worked with .NET and WPF.
+Global payments company (~5,000 people). My team owns developer tooling, cloud infrastructure, and the engineering platform.
 
-#### Avanade (2003 - 2006)
-###### Principal Solutions Developer - Chicago, IL
-Led development for Miller Brewing Company's intranet application, managing a team and contributing to agile methods. Played a key role in developing reusable technical assets, contributing to projects that were later adopted by Microsoft. Technologies included .NET and SQL Server.
+- Rolled out Claude to an engineering org of ~300 engineers, including budget management and usage reporting to keep AI spend visible and controlled.
+- Built shared agentic workflows on roughly a dozen plugins and ~100 skills, so teams reuse proven patterns instead of each writing their own.
+- Run agentic code review on all ~700 repos.
+- Build eval checks into CI so agent workflows and AI-generated changes are tested before they're promoted, and write the standards documents and ADRs that set how teams build and adopt them.
+- Restructured codebases for efficient agentic inspection using code graph tooling (codegraph), so agents navigate large codebases without brute-force reading.
+- Moved engineering documentation into agent-friendly git stores with metamaps: navigational maps agents read first to find the right document before loading it.
+- Use agent harnesses (including Grok Bot) to build shared workflows for non-code work, e.g. markdown as the single content source for presentations, with PPTX and PDF generated from it.
+- Consolidating CI/CD onto Azure Pipelines, replacing ~1,000 jobs across 4 Jenkins servers and 4 products, and untangling years of accumulated tooling decisions.
+- Standing up multi-account AWS for the Speedpay product under PCI-DSS.
+- Building self-service platform systems so product teams move faster without inheriting infrastructure complexity.
 
-#### IBM Global Services (1999 - 2003)
-###### Application Developer - Chicago, IL
-Developed web applications for Nalco and the Ohio Department of Education, transitioning systems to .NET and enhancing functionality. My technical expertise and leadership were instrumental in delivering successful projects. Worked with VB6, ASP, and SQL Server.
+### CSG
+**Senior Principal Systems Architect** · Jul 2021 – Sep 2025
 
-### Education and Certifications
-* 2020 - AWS Solutions Architect Associate (Aug 2020)
-* 2012 - Scaled Agile Framework (SAFe) Certified
-* 2005 - Microsoft Certified Solutions Developer (MCSD.NET) in C#
-* 2002 - Microsoft Certified Solutions Developer (MCSD) in Visual Basic 6
-* 1999 - Bachelors of Science from Missouri State University in Object Oriented Computer Information Systems with Java
-* Internship (summer 1998) - Cerner (Kansas City, MO): VB5 and ASP Developer
-* Internship (summer 1997) - Cerner (Kansas City, MO): VB5 Developer
-* Internship (summer 1996) - Hallmark Cards (Kansas City, MO):  COBOL Developer
+SaaS billing and revenue management (later acquired by NEC Netcracker). One of seven architects company-wide to hold the Senior Principal title.
+
+- Led the transformation of the Ascendon billing system into a cloud-native, serverless platform on AWS, cutting idle run rate per environment from ~$20K/mo to ~$75/mo and making APAC and EU expansion economically viable where it had been cost-prohibitive.
+- Rebuilt bill runs, the main workload, as serverless: a monthly 1M-subscriber run went from ~6 hours and ~$8K (amortized) to ~1 hour and ~$1K.
+- Rolled out Cursor to ~200 engineers: budget planning, plus the initial patterns and practices for rules, context organization, and reusable prompts.
+- Built the surrounding tooling for agentic testing and verification of AI-generated changes.
+- Voting member of the Enterprise Architecture Review Board, reviewing designs for DevOps, architecture, security, and operational efficiency; wrote standards documents and ADRs as a routine part of setting direction across teams I didn't manage.
+- Treated unit economics, cost-to-revenue, and gross margin as first-class architecture constraints for production SaaS on AWS.
+
+### PeopleScout (TrueBlue)
+**Senior Application Architect** · Oct 2019 – Jul 2021
+
+- Served as chief architect for the Affinix platform: owned the technical roadmap and platform architecture.
+- Owned partner integrations, CI, and the shared frameworks and tools that feature squads built on (Java, Node.js, Python, AWS).
+
+### Autobooks
+**Technology Lead** · Feb 2019 – Oct 2019 · **Senior Software Engineer** · Sep 2018 – Feb 2019
+
+Detroit fintech startup.
+
+- Led development and moved the product to a cloud-native platform on .NET Core and Azure.
+
+### CSG International
+**Principal Systems Architect** · Dec 2010 – Sep 2018 · **Systems Architect** · Nov 2006 – Nov 2010
+
+- Designed the next-generation delivery pipeline and set corporate-wide DevOps automation standards.
+- Mentored engineers and architects across teams.
+- Standardized the customer service rep (CSR) desktop application and its UI framework.
+
+### Earlier
+Architect, Avanade (2003–2006) · Developer, IBM Global Services (2000–2003). Microsoft-stack consulting.
+
+## Selected Projects
+
+- **Anzel:** a task manager purpose-built for my own AI-orchestrated workflow (private repo, github.com/kbrowns/Anzl). AI builds it, my agents work in it through an MCP server (19 tools, JSON Schema inputs, per-agent identity and scopes), and requests users feed into it are serviced by agents.
+
+## Education & Certification
+
+- B.S., Object-Oriented Computer Information Systems, Missouri State University (1999)
+- AWS Certified Solutions Architect – Associate (2020)
