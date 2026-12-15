@@ -1,408 +1,138 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>resume.md</title>
-<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
-<link rel="stylesheet" type="text/css" href="resume.css">
-<style>
-/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
-/*---------------------------------------------------------------------------------------------
- *  Copyright (c) Microsoft Corporation. All rights reserved.
- *  Licensed under the MIT License. See License.txt in the project root for license information.
- *--------------------------------------------------------------------------------------------*/
+<!doctype html><html><head><meta charset='utf-8'><style>
+@page {
+  size: Letter;
+  margin: 0.5in 0.6in;
+}
 
 body {
-	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
-	font-size: var(--vscode-markdown-font-size, 14px);
-	padding: 0 26px;
-	line-height: var(--vscode-markdown-line-height, 22px);
-	word-wrap: break-word;
-}
-
-#code-csp-warning {
-	position: fixed;
-	top: 0;
-	right: 0;
-	color: white;
-	margin: 16px;
-	text-align: center;
-	font-size: 12px;
-	font-family: sans-serif;
-	background-color:#444444;
-	cursor: pointer;
-	padding: 6px;
-	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
-}
-
-#code-csp-warning:hover {
-	text-decoration: none;
-	background-color:#007acc;
-	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
-}
-
-body.scrollBeyondLastLine {
-	margin-bottom: calc(100vh - 22px);
-}
-
-body.showEditorSelection .code-line {
-	position: relative;
-}
-
-body.showEditorSelection .code-active-line:before,
-body.showEditorSelection .code-line:hover:before {
-	content: "";
-	display: block;
-	position: absolute;
-	top: 0;
-	left: -12px;
-	height: 100%;
-}
-
-body.showEditorSelection li.code-active-line:before,
-body.showEditorSelection li.code-line:hover:before {
-	left: -30px;
-}
-
-.vscode-light.showEditorSelection .code-active-line:before {
-	border-left: 3px solid rgba(0, 0, 0, 0.15);
-}
-
-.vscode-light.showEditorSelection .code-line:hover:before {
-	border-left: 3px solid rgba(0, 0, 0, 0.40);
-}
-
-.vscode-light.showEditorSelection .code-line .code-line:hover:before {
-	border-left: none;
-}
-
-.vscode-dark.showEditorSelection .code-active-line:before {
-	border-left: 3px solid rgba(255, 255, 255, 0.4);
-}
-
-.vscode-dark.showEditorSelection .code-line:hover:before {
-	border-left: 3px solid rgba(255, 255, 255, 0.60);
-}
-
-.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
-	border-left: none;
-}
-
-.vscode-high-contrast.showEditorSelection .code-active-line:before {
-	border-left: 3px solid rgba(255, 160, 0, 0.7);
-}
-
-.vscode-high-contrast.showEditorSelection .code-line:hover:before {
-	border-left: 3px solid rgba(255, 160, 0, 1);
-}
-
-.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
-	border-left: none;
-}
-
-img {
-	max-width: 100%;
-	max-height: 100%;
-}
-
-a {
-	text-decoration: none;
-}
-
-a:hover {
-	text-decoration: underline;
-}
-
-a:focus,
-input:focus,
-select:focus,
-textarea:focus {
-	outline: 1px solid -webkit-focus-ring-color;
-	outline-offset: -1px;
-}
-
-hr {
-	border: 0;
-	height: 2px;
-	border-bottom: 2px solid;
+  font-family: 'Inter', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif;
+  font-size: 9.8pt;
+  line-height: 1.33;
+  color: #1d1d1f;
+  margin: 0;
+  padding: 0;
 }
 
 h1 {
-	padding-bottom: 0.3em;
-	line-height: 1.2;
-	border-bottom-width: 1px;
-	border-bottom-style: solid;
+  font-size: 22pt;
+  margin: 0 0 2px;
+  letter-spacing: -0.3px;
 }
 
-h1, h2, h3 {
-	font-weight: normal;
+h1 + p {
+  margin: 0 0 4px;
+  color: #555;
+  font-size: 9.2pt;
 }
 
-table {
-	border-collapse: collapse;
+h2 {
+  font-size: 10.5pt;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #1f4e79;
+  border-bottom: 1px solid #c9d3de;
+  padding-bottom: 2px;
+  margin: 12px 0 5px;
 }
 
-table > thead > tr > th {
-	text-align: left;
-	border-bottom: 1px solid;
+h3 {
+  font-size: 11pt;
+  margin: 8px 0 0;
+  page-break-after: avoid;
 }
 
-table > thead > tr > th,
-table > thead > tr > td,
-table > tbody > tr > th,
-table > tbody > tr > td {
-	padding: 5px 10px;
+h3 + p {
+  margin: 1px 0 3px;
+  color: #333;
 }
 
-table > tbody > tr + tr > td {
-	border-top: 1px solid;
+p {
+  margin: 3px 0;
 }
 
-blockquote {
-	margin: 0 7px 0 5px;
-	padding: 0 16px 0 10px;
-	border-left-width: 5px;
-	border-left-style: solid;
+ul {
+  margin: 3px 0 4px;
+  padding-left: 16px;
 }
 
-code {
-	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
-	font-size: 1em;
-	line-height: 1.357em;
+li {
+  margin: 1.5px 0;
 }
 
-body.wordWrap pre {
-	white-space: pre-wrap;
+li,
+p {
+  orphans: 2;
+  widows: 2;
 }
 
-pre:not(.hljs),
-pre.hljs code > div {
-	padding: 16px;
-	border-radius: 3px;
-	overflow: auto;
-}
-
-pre code {
-	color: var(--vscode-editor-foreground);
-	tab-size: 4;
-}
-
-/** Theming */
-
-.vscode-light pre {
-	background-color: rgba(220, 220, 220, 0.4);
-}
-
-.vscode-dark pre {
-	background-color: rgba(10, 10, 10, 0.4);
-}
-
-.vscode-high-contrast pre {
-	background-color: rgb(0, 0, 0);
-}
-
-.vscode-high-contrast h1 {
-	border-color: rgb(0, 0, 0);
-}
-
-.vscode-light table > thead > tr > th {
-	border-color: rgba(0, 0, 0, 0.69);
-}
-
-.vscode-dark table > thead > tr > th {
-	border-color: rgba(255, 255, 255, 0.69);
-}
-
-.vscode-light h1,
-.vscode-light hr,
-.vscode-light table > tbody > tr + tr > td {
-	border-color: rgba(0, 0, 0, 0.18);
-}
-
-.vscode-dark h1,
-.vscode-dark hr,
-.vscode-dark table > tbody > tr + tr > td {
-	border-color: rgba(255, 255, 255, 0.18);
-}
-
-</style>
-
-<style>
-/* Tomorrow Theme */
-/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
-/* Original theme - https://github.com/chriskempson/tomorrow-theme */
-
-/* Tomorrow Comment */
-.hljs-comment,
-.hljs-quote {
-	color: #8e908c;
-}
-
-/* Tomorrow Red */
-.hljs-variable,
-.hljs-template-variable,
-.hljs-tag,
-.hljs-name,
-.hljs-selector-id,
-.hljs-selector-class,
-.hljs-regexp,
-.hljs-deletion {
-	color: #c82829;
-}
-
-/* Tomorrow Orange */
-.hljs-number,
-.hljs-built_in,
-.hljs-builtin-name,
-.hljs-literal,
-.hljs-type,
-.hljs-params,
-.hljs-meta,
-.hljs-link {
-	color: #f5871f;
-}
-
-/* Tomorrow Yellow */
-.hljs-attribute {
-	color: #eab700;
-}
-
-/* Tomorrow Green */
-.hljs-string,
-.hljs-symbol,
-.hljs-bullet,
-.hljs-addition {
-	color: #718c00;
-}
-
-/* Tomorrow Blue */
-.hljs-title,
-.hljs-section {
-	color: #4271ae;
-}
-
-/* Tomorrow Purple */
-.hljs-keyword,
-.hljs-selector-tag {
-	color: #8959a8;
-}
-
-.hljs {
-	display: block;
-	overflow-x: auto;
-	color: #4d4d4c;
-	padding: 0.5em;
-}
-
-.hljs-emphasis {
-	font-style: italic;
-}
-
-.hljs-strong {
-	font-weight: bold;
-}
-</style>
-
-<style>
-/*
- * Markdown PDF CSS
- */
-
- body {
-	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
-	padding: 0 12px;
-}
-
-pre {
-	background-color: #f8f8f8;
-	border: 1px solid #cccccc;
-	border-radius: 3px;
-	overflow-x: auto;
-	white-space: pre-wrap;
-	overflow-wrap: break-word;
-}
-
-pre:not(.hljs) {
-	padding: 23px;
-	line-height: 19px;
-}
-
-blockquote {
-	background: rgba(127, 127, 127, 0.1);
-	border-color: rgba(0, 122, 204, 0.5);
-}
-
-.emoji {
-	height: 1.4em;
-}
-
-code {
-	font-size: 14px;
-	line-height: 19px;
-}
-
-/* for inline code */
-:not(pre):not(.hljs) > code {
-	color: #C9AE75; /* Change the old color so it seems less like an error */
-	font-size: inherit;
-}
-
-/* Page Break : use <div class="page"/> to insert page break
--------------------------------------------------------- */
-.page {
-	page-break-after: always;
-}
-
-</style>
-
-<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
-</head>
-<body>
-  <script>
-    mermaid.initialize({
-      startOnLoad: true,
-      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
-          ? 'dark'
-          : 'default'
-    });
-  </script>
-<h2 id="kelly-brownsberger">Kelly Brownsberger</h2>
-<p><a href="https://www.linkedin.com/in/kellybrownsberger">linkedin</a> | resume@kellybrownsberger.com</p>
-<p><img src="mug-embedded.jpg" alt=""></p>
-<h3 id="summary">Summary</h3>
-<p>Dynamic architect and technologist with extensive experience across the software development lifecycle. Passionate about agile, lean, and DevOps methodologies, I leverage technology to drive business success. Known for building scalable systems that delight users, I combine strategic thinking with practical execution. I thrive on challenges, consistently delivering solutions that exceed expectations and inspire teams to achieve more.</p>
-<p>References available upon request.</p>
-<h3 id="experience">Experience</h3>
-<h4 id="csg-systems-july-2021---present">CSG Systems (July 2021 - Present)</h4>
-<h5 id="senior-principal-systems-architect">Senior Principal Systems Architect</h5>
-<p>As one of only seven architects at CSG to hold the prestigious Senior Principal title, I lead the charge in transforming our Ascendon billing system into a cutting-edge, cloud-native, serverless platform. This strategic overhaul not only facilitated CSG's expansion into the APAC and EU markets—previously deemed cost-prohibitive—but also set a new standard for scalability and efficiency. My role extends beyond technical leadership; as a voting member of the Enterprise Architecture Review Board, I am a trusted advisor on DevOps, architecture, security, and operational efficiency. I am currently pioneering the integration of Agentic AI coding assistants, a move that is revolutionizing our development processes. The success of these initiatives has inspired similar transformative projects across our portfolio, underscoring my ability to drive innovation and deliver tangible business results through hands-on leadership and strategic vision.</p>
-<h4 id="peoplescout-trueblue-oct-2019---july-2021">PeopleScout (TrueBlue) (Oct 2019 - July 2021)</h4>
-<h5 id="senior-systems-architect">Senior Systems Architect</h5>
-<p>Chief Architect for PeopleScout, leading the technology roadmap and platform architecture for the Affinix platform. Spearheaded key partner integrations and maintained the continuous integration process. Built frameworks and tools that empowered feature squads, while engaging in strategic planning with stakeholders. My leadership was pivotal in driving technology adoption and operational excellence. Key technologies included Java, NodeJS, Python, and AWS services.</p>
-<h4 id="autobooks-sept-2018---oct-2019">Autobooks (Sept 2018 - Oct 2019)</h4>
-<h5 id="development-team-lead">Development Team Lead</h5>
-<p>Led development for a fintech startup, balancing feature development, production support, and architecture. Drove the transition to a cloud-native platform, enhancing scalability and performance. My leadership fostered a culture of innovation and resilience, ensuring the team consistently met ambitious goals. Utilized .NET Core, SQL Server, and Azure services.</p>
-<h4 id="csg-international-2006---2018">CSG International (2006 - 2018)</h4>
-<h6 id="principal-systems-architect---remote-employee">Principal Systems Architect - Remote Employee</h6>
-<p>Contributed to the design and development of CSG's next-gen delivery pipeline and led automation standards for a corporate-wide DevOps transformation. As a key architect, I drove consistency and agility across the organization, mentoring teams and delivering impactful solutions. Technologies included C#, .NET Core, and Jenkins.</p>
-<h6 id="systems-architect---chicago-il">Systems Architect - Chicago, IL</h6>
-<p>Architected and led development for CSG's CSR desktop application and UI framework standardization. Successfully rolled out Silverlight as a UI technology, impacting multiple applications and enhancing user experience. Worked with .NET and WPF.</p>
-<h4 id="avanade-2003---2006">Avanade (2003 - 2006)</h4>
-<h6 id="principal-solutions-developer---chicago-il">Principal Solutions Developer - Chicago, IL</h6>
-<p>Led development for Miller Brewing Company's intranet application, managing a team and contributing to agile methods. Played a key role in developing reusable technical assets, contributing to projects that were later adopted by Microsoft. Technologies included .NET and SQL Server.</p>
-<h4 id="ibm-global-services-1999---2003">IBM Global Services (1999 - 2003)</h4>
-<h6 id="application-developer---chicago-il">Application Developer - Chicago, IL</h6>
-<p>Developed web applications for Nalco and the Ohio Department of Education, transitioning systems to .NET and enhancing functionality. My technical expertise and leadership were instrumental in delivering successful projects. Worked with VB6, ASP, and SQL Server.</p>
-<h3 id="education-and-certifications">Education and Certifications</h3>
+</style></head><body><h1>Kelly Brownsberger</h1>
+<p>Detroit, MI (remote) · resume@kellybrownsberger.com · linkedin.com/in/kellybrownsberger · github.com/kbrowns · blog.kellybrownsberger.com</p>
+<p><strong>Platform engineering leader and hands-on builder · Agentic SDLC at org scale</strong></p>
+<h2>Summary</h2>
+<p>Twenty-plus years in, and I still find myself most at home in a terminal. I've led two enterprise rollouts of agentic development (Cursor at CSG, Claude at ACI Worldwide, ~500 engineers combined), covering budgets, usage reporting, shared skills and plugins, agentic code review, and agentic testing and verification, on top of 25+ years building software, most of it multi-tenant SaaS. I prefer production agentic systems over AI science experiments, validated rebuilds over speculative rewrites, GitOps and self-service over ticket queues, and honest pushback over polite agreement. I keep one foot in the tech and one foot in leadership, and I've never been happy as a hands-off manager.</p>
+<h2>Skills</h2>
 <ul>
-<li>2020 - AWS Solutions Architect Associate (Aug 2020)</li>
-<li>2012 - Scaled Agile Framework (SAFe) Certified</li>
-<li>2005 - Microsoft Certified Solutions Developer (MCSD.NET) in C#</li>
-<li>2002 - Microsoft Certified Solutions Developer (MCSD) in Visual Basic 6</li>
-<li>1999 - Bachelors of Science from Missouri State University in Object Oriented Computer Information Systems with Java</li>
-<li>Internship (summer 1998) - Cerner (Kansas City, MO): VB5 and ASP Developer</li>
-<li>Internship (summer 1997) - Cerner (Kansas City, MO): VB5 Developer</li>
-<li>Internship (summer 1996) - Hallmark Cards (Kansas City, MO):  COBOL Developer</li>
+<li><strong>Agentic SDLC &amp; developer AI enablement:</strong> Claude Code, Cursor, shared skills and plugins, rules and context engineering, reusable prompts, agentic code review, agentic testing and verification, agent harnesses for non-code workflows</li>
+<li><strong>Agent-ready codebases &amp; docs:</strong> code graphs (codegraph), docs in git as agent-friendly stores, metamaps (navigational maps for agents), markdown as single source for generated PPTX/PDF</li>
+<li><strong>AI cost management:</strong> budget planning and management, usage reporting across an org of ~300 engineers</li>
+<li><strong>Standards &amp; quality gates:</strong> written standards documents, architecture decision records (ADRs), eval checks in CI</li>
+<li><strong>Platform engineering:</strong> AWS multi-account, PCI-DSS, serverless/cloud-native on AWS, Terraform, CI/CD (Azure Pipelines), GitOps, self-service developer platforms</li>
+<li><strong>Languages:</strong> C#/.NET, TypeScript/Node.js, Java, Python</li>
 </ul>
-
-</body>
-</html>
+<h2>Experience</h2>
+<h3>ACI Worldwide</h3>
+<p><strong>Chief Architect of Applications → Sr. Director, Platform Engineering</strong> · Sep 2025 – Present</p>
+<p>Global payments company (~5,000 people). My team owns developer tooling, cloud infrastructure, and the engineering platform.</p>
+<ul>
+<li>Rolled out Claude to an engineering org of ~300 engineers, including budget management and usage reporting to keep AI spend visible and controlled.</li>
+<li>Built shared agentic workflows on roughly a dozen plugins and ~100 skills, so teams reuse proven patterns instead of each writing their own.</li>
+<li>Run agentic code review on all ~700 repos.</li>
+<li>Build eval checks into CI so agent workflows and AI-generated changes are tested before they're promoted, and write the standards documents and ADRs that set how teams build and adopt them.</li>
+<li>Restructured codebases for efficient agentic inspection using code graph tooling (codegraph), so agents navigate large codebases without brute-force reading.</li>
+<li>Moved engineering documentation into agent-friendly git stores with metamaps: navigational maps agents read first to find the right document before loading it.</li>
+<li>Use agent harnesses (including Grok Bot) to build shared workflows for non-code work, e.g. markdown as the single content source for presentations, with PPTX and PDF generated from it.</li>
+<li>Consolidating CI/CD onto Azure Pipelines, replacing ~1,000 jobs across 4 Jenkins servers and 4 products, and untangling years of accumulated tooling decisions.</li>
+<li>Standing up multi-account AWS for the Speedpay product under PCI-DSS.</li>
+<li>Building self-service platform systems so product teams move faster without inheriting infrastructure complexity.</li>
+</ul>
+<h3>CSG</h3>
+<p><strong>Senior Principal Systems Architect</strong> · Jul 2021 – Sep 2025</p>
+<p>SaaS billing and revenue management (later acquired by NEC Netcracker). One of seven architects company-wide to hold the Senior Principal title.</p>
+<ul>
+<li>Led the transformation of the Ascendon billing system into a cloud-native, serverless platform on AWS, cutting idle run rate per environment from ~$20K/mo to ~$75/mo and making APAC and EU expansion economically viable where it had been cost-prohibitive.</li>
+<li>Rebuilt bill runs, the main workload, as serverless: a monthly 1M-subscriber run went from ~6 hours and ~$8K (amortized) to ~1 hour and ~$1K.</li>
+<li>Rolled out Cursor to ~200 engineers: budget planning, plus the initial patterns and practices for rules, context organization, and reusable prompts.</li>
+<li>Built the surrounding tooling for agentic testing and verification of AI-generated changes.</li>
+<li>Voting member of the Enterprise Architecture Review Board, reviewing designs for DevOps, architecture, security, and operational efficiency; wrote standards documents and ADRs as a routine part of setting direction across teams I didn't manage.</li>
+<li>Treated unit economics, cost-to-revenue, and gross margin as first-class architecture constraints for production SaaS on AWS.</li>
+</ul>
+<h3>PeopleScout (TrueBlue)</h3>
+<p><strong>Senior Application Architect</strong> · Oct 2019 – Jul 2021</p>
+<ul>
+<li>Served as chief architect for the Affinix platform: owned the technical roadmap and platform architecture.</li>
+<li>Owned partner integrations, CI, and the shared frameworks and tools that feature squads built on (Java, Node.js, Python, AWS).</li>
+</ul>
+<h3>Autobooks</h3>
+<p><strong>Technology Lead</strong> · Feb 2019 – Oct 2019 · <strong>Senior Software Engineer</strong> · Sep 2018 – Feb 2019</p>
+<p>Detroit fintech startup.</p>
+<ul>
+<li>Led development and moved the product to a cloud-native platform on .NET Core and Azure.</li>
+</ul>
+<h3>CSG International</h3>
+<p><strong>Principal Systems Architect</strong> · Dec 2010 – Sep 2018 · <strong>Systems Architect</strong> · Nov 2006 – Nov 2010</p>
+<ul>
+<li>Designed the next-generation delivery pipeline and set corporate-wide DevOps automation standards.</li>
+<li>Mentored engineers and architects across teams.</li>
+<li>Standardized the customer service rep (CSR) desktop application and its UI framework.</li>
+</ul>
+<h3>Earlier</h3>
+<p>Architect, Avanade (2003–2006) · Developer, IBM Global Services (2000–2003). Microsoft-stack consulting.</p>
+<h2>Selected Projects</h2>
+<ul>
+<li><strong>Anzel:</strong> a task manager purpose-built for my own AI-orchestrated workflow (private repo, github.com/kbrowns/Anzl). AI builds it, my agents work in it through an MCP server (19 tools, JSON Schema inputs, per-agent identity and scopes), and requests users feed into it are serviced by agents.</li>
+</ul>
+<h2>Education &amp; Certification</h2>
+<ul>
+<li>B.S., Object-Oriented Computer Information Systems, Missouri State University (1999)</li>
+<li>AWS Certified Solutions Architect – Associate (2020)</li>
+</ul></body></html>
